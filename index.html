@@ -3,10 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>repoejemplo</title>
+  <title>repoejemplo · Recursos para explorar la psicología</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+    h1 { margin-bottom: .2rem; }
+    .aviso { background: #fff8e1; border-left: 4px solid #f5b800; padding: .6rem 1rem; margin: 1rem 0 2rem; }
+    h2 { margin-top: 2.2rem; border-bottom: 2px solid #eee; padding-bottom: .3rem; }
+    ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: .8rem; }
+    li { border: 1px solid #ddd; border-radius: 8px; padding: .7rem .9rem; }
+    li a { font-weight: 600; text-decoration: none; color: #0b5cad; }
+    li a:hover { text-decoration: underline; }
+    li span { display: block; font-size: .9rem; color: #555; margin-top: .2rem; }
+    footer { margin-top: 3rem; font-size: .85rem; color: #777; }
+  </style>
 </head>
 <body>
   <h1>Esta es una repo de ejemplo</h1>
   <p>Puedes clonarla, editar este archivo y subir tus cambios.</p>
+  <div class="aviso">Abajo hay una lista de recursos para explorar la psicología con herramientas, datos y tutoriales. <strong>Ejercicio:</strong> agrega tu propio recurso favorito, haz commit y push.</div>
+
+  <h2>🛠️ Herramientas de análisis</h2>
+  <ul>
+    <li><a href="https://www.jamovi.org">jamovi</a><span>Estadística gratuita con interfaz gráfica, construida sobre R.</span></li>
+    <li><a href="https://jasp-stats.org">JASP</a><span>Análisis frecuentista y bayesiano, con interfaz simple.</span></li>
+    <li><a href="https://www.r-project.org">R</a><span>Lenguaje estándar para estadística y análisis de datos.</span></li>
+    <li><a href="https://lavaan.ugent.be">lavaan</a><span>Paquete de R para ecuaciones estructurales, CFA y mediación.</span></li>
+    <li><a href="https://personality-project.org/r/psych/">psych (R)</a><span>Paquete de William Revelle para psicometría y análisis factorial.</span></li>
+    <li><a href="https://pingouin-stats.org">Pingouin</a><span>Estadística para psicología en Python, fácil de usar.</span></li>
+    <li><a href="https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower">G*Power</a><span>Análisis de poder y tamaño muestral.</span></li>
+    <li><a href="https://www.zotero.org">Zotero</a><span>Gestor de referencias gratuito y de código abierto.</span></li>
+    <li><a href="https://quarto.org">Quarto</a><span>Informes y artículos reproducibles con código y texto juntos.</span></li>
+  </ul>
+
+  <h2>🧪 Crear experimentos</h2>
+  <ul>
+    <li><a href="https://www.psychopy.org">PsychoPy</a><span>Experimentos de psicología y neurociencia, con editor gráfico o Python.</span></li>
+    <li><a href="https://osdoc.cogsci.nl">OpenSesame</a><span>Constructor gráfico de experimentos para ciencias sociales.</span></li>
+    <li><a href="https://www.jspsych.org">jsPsych</a><span>Experimentos conductuales en el navegador con JavaScript.</span></li>
+    <li><a href="https://pavlovia.org">Pavlovia</a><span>Aloja y ejecuta experimentos en línea, integrado con PsychoPy.</span></li>
+    <li><a href="https://gorilla.sc">Gorilla</a><span>Plataforma de experimentos en línea sin programar.</span></li>
+    <li><a href="https://mne.tools">MNE-Python</a><span>Análisis de datos de EEG y MEG.</span></li>
+  </ul>
+
+  <h2>📊 Datos abiertos</h2>
+  <ul>
+    <li><a href="https://osf.io">Open Science Framework (OSF)</a><span>Miles de proyectos con datos, materiales y preregistros.</span></li>
+    <li><a href="https://www.psycharchives.org">PsychArchives</a><span>Repositorio de la psicología científica.</span></li>
+    <li><a href="https://openpsychometrics.org/_rawdata/">Open-Source Psychometrics Project</a><span>Datos crudos de cuestionarios de personalidad y más.</span></li>
+    <li><a href="https://implicit.harvard.edu/implicit/">Project Implicit</a><span>Datos y tests de asociación implícita.</span></li>
+    <li><a href="https://openneuro.org">OpenNeuro</a><span>Datos de neuroimagen (fMRI, EEG) abiertos.</span></li>
+    <li><a href="https://www.humanconnectome.org">Human Connectome Project</a><span>Datos de conectividad cerebral en miles de personas.</span></li>
+    <li><a href="https://openpsychologydata.metajnl.com">Journal of Open Psychology Data</a><span>Artículos que describen conjuntos de datos reutilizables.</span></li>
+    <li><a href="https://www.icpsr.umich.edu">ICPSR</a><span>Gran archivo de datos de ciencias sociales.</span></li>
+    <li><a href="https://www.gesis.org">GESIS</a><span>Datos de encuestas y servicios de investigación social.</span></li>
+    <li><a href="https://www.worldvaluessurvey.org">World Values Survey</a><span>Encuestas sobre valores en decenas de países.</span></li>
+    <li><a href="https://nda.nih.gov">NIMH Data Archive</a><span>Datos de cientos de proyectos de salud mental.</span></li>
+    <li><a href="https://coes.cl/encuesta-panel/">ELSOC (COES)</a><span>Estudio longitudinal de la sociedad chilena.</span></li>
+    <li><a href="https://www.vanderbilt.edu/lapop/">LAPOP</a><span>Encuestas de opinión pública en América Latina.</span></li>
+    <li><a href="https://www.kaggle.com/datasets">Kaggle Datasets</a><span>Muchos conjuntos de datos para practicar análisis.</span></li>
+  </ul>
+
+  <h2>📚 Tutoriales y libros gratuitos</h2>
+  <ul>
+    <li><a href="https://learningstatisticswithr.com">Learning Statistics with R</a><span>Libro de Danielle Navarro, pensado para psicología.</span></li>
+    <li><a href="https://www.learnstatswithjamovi.com">Learning Statistics with jamovi</a><span>Versión del libro anterior usando jamovi.</span></li>
+    <li><a href="https://r4ds.hadley.nz">R for Data Science</a><span>Introducción a R y el tidyverse.</span></li>
+    <li><a href="https://lakens.github.io/statistical_inferences/">Improving Your Statistical Inferences</a><span>Libro gratuito de Daniël Lakens sobre inferencia y poder.</span></li>
+    <li><a href="https://www.youtube.com/@statquest">StatQuest (YouTube)</a><span>Estadística explicada de forma clara y visual.</span></li>
+    <li><a href="https://www.youtube.com/@crashcourse">Crash Course (YouTube)</a><span>Cursos breves, incluyendo introducción a la psicología.</span></li>
+    <li><a href="https://neuromatch.io">Neuromatch Academy</a><span>Cursos gratuitos de neurociencia computacional.</span></li>
+  </ul>
+
+  <h2>🏛️ Instituciones y ciencia abierta</h2>
+  <ul>
+    <li><a href="https://www.apa.org">APA</a><span>Asociación Americana de Psicología: guías, normas APA y noticias.</span></li>
+    <li><a href="https://www.psychologicalscience.org">APS</a><span>Asociación para la Ciencia Psicológica.</span></li>
+    <li><a href="https://www.who.int/health-topics/mental-health">OMS: salud mental</a><span>Datos e informes oficiales de salud mental.</span></li>
+    <li><a href="https://www.nimh.nih.gov">NIMH</a><span>Instituto Nacional de Salud Mental de EE. UU.</span></li>
+    <li><a href="https://sipsych.org">Sociedad Interamericana de Psicología</a><span>Red de psicólogas y psicólogos de las Américas.</span></li>
+    <li><a href="https://psyarxiv.com">PsyArXiv</a><span>Preprints de psicología de acceso libre.</span></li>
+    <li><a href="https://www.cos.io">Center for Open Science</a><span>Impulsa la replicación, el preregistro y los datos abiertos.</span></li>
+    <li><a href="https://psysciacc.org">Psychological Science Accelerator</a><span>Red mundial de laboratorios que hacen estudios colaborativos.</span></li>
+    <li><a href="https://scielo.org">SciELO</a><span>Revistas científicas de acceso abierto de Iberoamérica.</span></li>
+    <li><a href="https://www.redalyc.org">Redalyc</a><span>Revistas de ciencias sociales y psicología en español.</span></li>
+    <li><a href="https://scholar.google.com">Google Scholar</a><span>Buscador de artículos académicos.</span></li>
+  </ul>
+
+  <footer>Repo de ejemplo para practicar git. Revisa que los enlaces sigan activos antes de compartirlos.</footer>
 </body>
 </html>

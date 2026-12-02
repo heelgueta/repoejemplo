@@ -16,3 +16,7 @@ Esta es una **repo de ejemplo**. Sirve para practicar cómo clonarla, editarla y
    git commit -m "Describe tu cambio"
    git push
    ```
+
+## Contenido
+
+`index.html` incluye una lista de recursos para explorar la psicología: herramientas, datos abiertos, tutoriales e instituciones.
