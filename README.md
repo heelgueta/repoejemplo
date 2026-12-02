@@ -19,4 +19,4 @@ Esta es una **repo de ejemplo**. Sirve para practicar cómo clonarla, editarla y
 
 ## Contenido
 
-`index.html` incluye una lista de recursos para explorar la psicología: herramientas, datos abiertos, tutoriales e instituciones.
+`index.html` tiene dos pestañas: **Enlaces** (herramientas, datos abiertos, tutoriales e instituciones) y **Repos de GitHub** (repositorios reales para explorar, con buscador y filtros).
